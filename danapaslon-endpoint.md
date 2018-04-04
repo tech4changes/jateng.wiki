@@ -1,6 +1,6 @@
 # danapaslon endpoint
 ### Contoh request
-curl -X get http://api.pemiluapi.org/pilgubjateng/api/v1/danapaslon
+`curl -X get http://api.pemiluapi.org/pilgubjateng/api/v1/danapaslon`
 
 ### Contoh keluaran
 `[
