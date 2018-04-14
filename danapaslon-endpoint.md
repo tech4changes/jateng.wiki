@@ -9,4 +9,5 @@
         "laporan_awal_dana_kampanye": " 200,000,000 ", 
         "nama_kepala_daerah": "H. GANJAR PRANOWO, S.H., M.IP", 
         "nama_wakil_kepala_daerah": "H. TAJ YASIN", 
-        "no urut": .... `
+        "no urut": .... 
+```
