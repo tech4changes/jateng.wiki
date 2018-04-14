@@ -3,7 +3,8 @@
 `curl -X get http://api.pemiluapi.org/pilgubjateng/api/v1/tahapanpilgub`
 
 ### contoh keluaran
-`{
+```json
+{
     "penyelenggaraan": [
         {
             "detail": "Syarat Dukungan Pasangan Calon Perseorangan", 
