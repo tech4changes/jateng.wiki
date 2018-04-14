@@ -2,7 +2,8 @@
 ### contoh request
 `curl -X get http://api.pemiluapi.org/pilgubjateng/api/v1/profilpaslon`
 ### contoh keluaran :
-`[
+```json
+[
     {
         "gender_kepala_daerah": "LAKI-LAKI", 
         "gender_wakil_kepala_daerah": "LAKI-LAKI", 
