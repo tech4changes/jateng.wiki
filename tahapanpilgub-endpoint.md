@@ -15,4 +15,5 @@
         {
             "detail": "Pendaftaran Pasangan Calon", 
             "tahapan": "Penyelenggaraan", 
-            "tgl_akhir ..........`
+            "tgl_akhir ..........
+```
